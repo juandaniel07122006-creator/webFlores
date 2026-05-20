@@ -1,0 +1,30 @@
+
+.contenedor{
+    position:relative;
+    display:inline-block;
+    text-align: center;
+}
+.texto-encima{
+    color:white;
+    position: absolute;
+    top:10px;
+    left:10px;
+  
+}
+.centrado{
+    position:absolute; 
+    top:50%;
+    left:50%; 
+    transform:translate(-50%, -50%);
+    font-size:30px ;
+    font-family: Georgia, 'Times New Roman', Times, serif ;
+    padding: 200px -150px 150px 250px ;
+
+}
+.quienes{
+    background-color: rgb(230,230,230);
+    
+}
+
+      
+
